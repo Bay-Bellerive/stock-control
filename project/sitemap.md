@@ -114,7 +114,7 @@ The shared frontend is a single HTML page. It has two views: the **Stock overvie
 | Weekly stock history | "History" | supervisor, manager | Per-week movement/audit log; download CSV |
 | Record stock movement | "Record movement" | all | Log delivery / wastage / transfer / staff meal / correction against one product |
 | Confirm count | typing in a row's on-hand box | supervisor, manager | Confirms the change ("from 4 bottles to 6 bottles?", or "Mark as Not counted?") with an optional reason |
-| Start stocktake | "Start stocktake" | all | Physical count entry per area, with draft autosave and variance-reason enforcement; shift and event stocktakes can be partial (blanks keep their quantity), Weekly needs every product |
+| Start stocktake | "Start stocktake" | all | Physical count entry per area, with draft autosave and variance-reason enforcement; each product shows when it was last counted and by whom (not the number); shift and event stocktakes can be partial (blanks keep their quantity), Weekly needs every product |
 | Add stock item | "+ Add item" | manager | Create a new product with category, optional subgroup, unit, targets, supplier (from Admin → Suppliers, or typed), pack size, portion info and optional unit cost |
 | Edit stock item | row "Edit item" | manager | Edit an existing product's details (not its on-hand quantity), including its unit cost, status and moving it to another section |
 | Import items from CSV | "Import CSV" | manager | Download a template, choose a CSV, preview what each row will do (Add / Update / Skip), then import into the current section. Existing products are only updated when "Also update products that already exist" is ticked, and blank cells keep current values |
