@@ -32,7 +32,7 @@ Roles referenced throughout: **staff** (count/record only), **supervisor** (staf
 ## 4. Start and submit a stocktake
 
 1. User clicks "Start stocktake"; dialog opens pre-filled with the current area and "Morning shift" type; counts start blank by design (independent physical count, not pre-filled from system stock).
-   - Under each product name a small grey line shows when it was last counted and by whom, e.g. "Last counted 07/12/2026, 9:15 pm by Sam", or "Not counted yet". It uses the newest stocktake, count correction or typed count in the history the page already has. The previous count itself is deliberately not shown, so counts stay independent.
+   - Under each product name a small grey line shows when it was last counted and by whom, e.g. "Last counted 07/12/2026 by Sam" (date only, Hobart time), or "Not counted yet". It uses the newest stocktake, count correction or typed count in the history the page already has. The previous count itself is deliberately not shown, so counts stay independent.
    - On screens 720px wide or less the table becomes one block per product (name, count box and unit on one line, "Reason if different" underneath) so there is no sideways scrolling; the Submit bar stays pinned to the bottom.
 2. Switching stocktake type to "Special event" reveals a required event-name field.
 3. As the user types counts/notes, a debounced (300 ms) per-user-per-area draft is written to `localStorage`; switching area or closing/hiding the tab also force-saves the draft. Reopening the dialog for that area resumes the draft ("Resumed unsaved counts for this area").
