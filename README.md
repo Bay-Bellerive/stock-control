@@ -147,3 +147,5 @@ Done — pushed to `main` at https://github.com/linh-luu-bay/stock-control. (An 
 ## Excluded
 
 Git history/configuration prior to this repo's own history, old deployment tarballs, packaging caches, legacy one-off transformation scripts, database files, dependencies, and credentials are excluded from what gets committed. `worker/.env.local` in particular must never be committed — it holds live Supabase credentials.
+
+Deploy test after org transfer – 10/12/2026
